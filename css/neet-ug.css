@@ -1,0 +1,191 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:Arial, Helvetica, sans-serif;
+  overflow-x:hidden;
+  background:#fff;
+}
+.container{
+  width:90%;
+  max-width:1200px;
+  margin:auto;
+}
+
+/* BANNER*/
+.neet-banner{
+  position:relative;
+  width:100%;
+  height:380px;
+  overflow:hidden;
+  margin-top:120px;
+}
+.neet-banner img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+.neet-overlay{
+  position:absolute;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background:rgba(4, 6, 7, 0.65);
+}
+
+.neet-banner-content{
+  position:absolute;
+
+  top:50%;
+  left:50%;
+
+  transform:translate(-50%,-50%);
+
+  text-align:center;
+
+  z-index:5;
+}
+
+.neet-banner-content h1{
+  font-size:44px;
+  color:#fff;
+  font-weight:800;
+  margin-bottom:18px;
+}
+
+/* BREADCRUMB */
+
+.breadcrumb{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:12px;
+}
+
+.breadcrumb a{
+  color:#fff;
+  text-decoration:none;
+  font-size:18px;
+  font-weight:600;
+}
+
+.breadcrumb span{
+  color:#fff;
+  font-size:18px;
+}
+
+.breadcrumb p{
+  color:#9bc56d;
+  font-size:18px;
+  font-weight:700;
+}
+
+/* CONTENT*/
+
+.neet-content-section{
+  padding:70px 0;
+  background:#fff;
+}
+.neet-content{
+  max-width:1100px;
+  margin:auto;
+}
+
+.neet-content p{
+  font-size:18px;
+  line-height:2;
+  color:#757577;
+  margin-bottom:20px;
+}
+.neet-content h3{
+  font-size:20px;
+  color:#3b3c3e;
+  margin-top:35px;
+  margin-bottom:6px;
+  font-weight:600;
+}
+
+/*  TABLET */
+@media(min-width:768px) and (max-width:1024px){
+
+  .neet-banner{
+    height:300px;
+    margin-top:105px;
+  }
+
+  .neet-banner-content h1{
+    font-size:46px;
+  }
+
+  .breadcrumb a,
+  .breadcrumb span,
+  .breadcrumb p{
+    font-size:16px;
+  }
+
+  .neet-content-section{
+    padding:70px 0;
+  }
+
+  .neet-content p{
+    font-size:16px;
+    line-height:1.9;
+  }
+  .neet-content h3{
+    font-size:20px;
+  }
+}
+
+/* MOBIL */
+
+@media(max-width:767px){
+
+  .neet-banner{
+    height:240px;
+    margin-top:90px;
+  }
+
+  .neet-banner-content{
+    width:100%;
+    padding:0 15px;
+  }
+
+  .neet-banner-content h1{
+    font-size:34px;
+    margin-bottom:14px;
+  }
+
+  .breadcrumb{
+    gap:8px;
+    flex-wrap:wrap;
+  }
+
+  .breadcrumb a,
+  .breadcrumb span,
+  .breadcrumb p{
+    font-size:14px;
+  }
+
+  .neet-content-section{
+    padding:55px 0;
+  }
+
+  .neet-content p{
+    font-size:15px;
+    line-height:1.9;
+    margin-bottom:20px;
+  }
+
+  .neet-content h3{
+    font-size:18px;
+    margin-top:20px;
+  }
+}

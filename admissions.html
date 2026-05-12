@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  />
+
+  <title>Admissions - RR Global Education</title>
+
+  <!-- CSS -->
+
+  <link rel="stylesheet" href="css/header.css" />
+  <link rel="stylesheet" href="css/footer.css" />
+  <link rel="stylesheet" href="css/admissions.css" />
+
+  <!-- FONT AWESOME -->
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+
+</head>
+
+<body>
+
+  <!-- HEADER -->
+
+  <div id="header"></div>
+
+  <!-- =========================
+       BANNER
+  ========================= -->
+
+  <section class="admission-banner">
+
+    <img src="images/about1.jpg" alt="" />
+
+    <div class="banner-overlay"></div>
+
+    <div class="banner-content">
+
+      <h1>Admissions</h1>
+
+      <!-- BREADCRUMB -->
+
+      <div class="breadcrumb">
+
+        <a href="index.html">
+          RR Global Education
+        </a>
+
+        <span>
+          >
+        </span>
+
+        <p>
+          Admissions
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- =========================
+       ADMISSION SECTION
+  ========================= -->
+
+  <section class="admission-section">
+
+    <div class="container admission-grid">
+
+      <!-- LEFT -->
+
+      <div class="admission-left">
+
+        <span class="sub-heading">
+          Book Your Seat
+        </span>
+
+        <h2>
+          Make An Appointment to Book your Seat
+        </h2>
+
+        <div class="green-line"></div>
+
+        <p>
+          We provide professional guidance and complete admission support
+          for MBBS, MD, MS and Medical PG courses across India and Abroad.
+        </p>
+
+        <!-- FEATURES -->
+
+        <div class="feature-grid">
+
+          <div class="feature-box">
+
+            <i class="fa-solid fa-user-doctor"></i>
+
+            <h3>Expert Guidance</h3>
+
+            <p>
+              Professional counselling support for every student.
+            </p>
+
+          </div>
+
+          <div class="feature-box">
+
+            <i class="fa-solid fa-graduation-cap"></i>
+
+            <h3>Medical Admissions</h3>
+
+            <p>
+              Get admissions in top universities with support.
+            </p>
+
+          </div>
+
+          <div class="feature-box">
+
+            <i class="fa-solid fa-earth-asia"></i>
+
+            <h3>MBBS Abroad</h3>
+
+            <p>
+              Complete abroad admission assistance and counselling.
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- RIGHT -->
+
+      <div class="admission-form-box">
+
+        <div class="form-bg-icon">
+          <i class="fa-solid fa-user-nurse"></i>
+        </div>
+
+        <h3>
+          Make An Appointment
+        </h3>
+          <form
+            id="appointmentForm"
+            action="https://formsubmit.co/rrgolbalmbbsabroad9@gmail.com"
+            method="POST"
+          >
+
+            <!-- HIDDEN -->
+
+            <input
+              type="hidden"
+              name="_captcha"
+              value="false"
+            />
+
+            <input
+              type="hidden"
+              name="_template"
+              value="table"
+            />
+
+            <!-- NAME -->
+
+            <div class="input-box">
+
+              <label>Your name</label>
+
+              <input
+                type="text"
+                name="name"
+                required
+              />
+
+            </div>
+
+            <!-- EMAIL -->
+
+            <div class="input-box">
+
+              <label>Your email</label>
+
+              <input
+                type="email"
+                name="email"
+                required
+              />
+
+            </div>
+
+            <!-- PHONE NUMBER -->
+
+            <div class="input-box">
+
+              <label>Phone Number</label>
+
+              <input
+                type="tel"
+                name="phone"
+                required
+              />
+
+            </div>
+
+            <!-- SUBJECT -->
+
+            <div class="input-box">
+
+              <label>Subject</label>
+
+              <input
+                type="text"
+                name="subject"
+                required
+              />
+
+            </div>
+
+            <!-- MESSAGE -->
+
+            <div class="input-box">
+
+              <label>Your message (optional)</label>
+
+              <textarea
+                name="message"
+              ></textarea>
+
+            </div>
+
+            <!-- BUTTON -->
+
+            <button type="submit">
+
+              Submit Appointment
+
+            </button>
+
+          </form>
+        
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+
+  <div id="footer"></div>
+
+  <!-- JS -->
+
+  <script src="js/header-footer.js"></script>
+    <script>
+  const form =
+  document.getElementById("appointmentForm");
+
+  form.addEventListener("submit", function(){
+
+    setTimeout(() => {
+
+      form.reset();
+
+    }, 1000);
+
+  });
+
+  </script>
+
+</body>
+
+</html>

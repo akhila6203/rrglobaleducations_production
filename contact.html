@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  />
+
+  <title>Contact - RR Global Education</title>
+
+  <!-- CSS -->
+
+  <link rel="stylesheet" href="css/header.css" />
+  <link rel="stylesheet" href="css/footer.css" />
+  <link rel="stylesheet" href="css/contact.css" />
+
+  <!-- FONT AWESOME -->
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+
+</head>
+
+<body>
+
+  <!-- HEADER -->
+
+  <div id="header"></div>
+
+  <!-- =========================
+       CONTACT BANNER
+  ========================= -->
+
+  <section class="contact-banner">
+
+    <img src="images/about1.jpg" alt="" />
+
+    <div class="contact-overlay"></div>
+
+    <div class="contact-banner-content">
+
+      <h1>Contact</h1>
+
+      <!-- BREADCRUMB -->
+
+      <div class="breadcrumb">
+
+        <a href="index.html">
+          RR Global Education
+        </a>
+
+        <span>></span>
+
+        <p>Contact</p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- CONTACT SECTION -->
+
+  <section class="contact-section">
+
+    <!-- BG TEXT -->
+
+    <div class="contact-bg-text">
+      Contact
+    </div>
+    <div class="container">
+      <!-- TITLE -->
+      <div class="contact-title">
+        <span>Get In Touch</span>
+        <h2>
+          Feel Free To Contact
+        </h2>
+      </div>
+      <!-- CONTACT BOXES -->
+      <div class="contact-info-grid">
+        <!-- BOX -->
+        <div class="contact-info-box">
+          <div class="info-icon">
+            <i class="fa-solid fa-location-dot"></i>
+          </div>
+          <div class="info-content">
+            <h3>Address:</h3>
+            <p>
+              Bengaluru, Hyderabad, 560043.
+            </p>
+
+          </div>
+
+        </div>
+
+        <!-- BOX -->
+
+        <div class="contact-info-box">
+          <div class="info-icon">
+            <i class="fa-solid fa-envelope"></i>
+          </div>
+          <div class="info-content">
+            <h3>Email:</h3>
+            <p>
+              rrglobalmbbsabroad9@gmail.com
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- FORM GRID -->
+      <div class="contact-form-grid">
+        <!-- LEFT IMAGE -->
+        <div class="contact-left">
+          <img src="images/contact1.jpg" alt="" />
+        </div>
+
+        <!-- RIGHT FORM -->
+        <div class="contact-right">
+
+          <span class="book-text">
+            Book Now
+          </span>
+
+          <h2>
+            Make An Appointment To
+            Book Your Seat
+          </h2>
+
+          <div class="green-line"></div>
+              <form
+  id="contactForm"
+  action="https://formsubmit.co/rrgolbalmbbsabroad9@gmail.com"
+  method="POST"
+>
+
+  <!-- HIDDEN -->
+
+  <input
+    type="hidden"
+    name="_captcha"
+    value="false"
+  />
+
+  <input
+    type="hidden"
+    name="_template"
+    value="table"
+  />
+
+  <!-- NAME -->
+
+  <div class="form-group">
+
+    <label>Your name</label>
+
+    <input
+      type="text"
+      name="name"
+      required
+    />
+
+  </div>
+
+  <!-- EMAIL -->
+
+  <div class="form-group">
+
+    <label>Your email</label>
+
+    <input
+      type="email"
+      name="email"
+      required
+    />
+
+  </div>
+
+  <!-- PHONE NUMBER -->
+
+  <div class="form-group">
+
+    <label>Phone Number</label>
+
+    <input
+      type="tel"
+      name="phone"
+      required
+    />
+
+  </div>
+
+  <!-- SUBJECT -->
+
+  <div class="form-group">
+
+    <label>Subject</label>
+
+    <input
+      type="text"
+      name="subject"
+      required
+    />
+
+  </div>
+
+  <!-- MESSAGE -->
+
+  <div class="form-group">
+
+    <label>Your message (optional)</label>
+
+    <textarea
+      name="message"
+    ></textarea>
+
+  </div>
+
+  <!-- BUTTON -->
+
+  <button type="submit">
+
+    Submit
+
+  </button>
+
+</form>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+
+  <div id="footer"></div>
+
+  <!-- JS -->
+
+  <script src="js/header-footer.js"></script>
+  <script>
+
+const contactForm =
+document.getElementById("contactForm");
+
+contactForm.addEventListener("submit", function(){
+
+  setTimeout(() => {
+
+    contactForm.reset();
+
+  }, 1000);
+
+});
+
+</script>
+
+</body>
+
+</html>

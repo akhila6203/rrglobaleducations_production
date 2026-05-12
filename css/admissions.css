@@ -1,0 +1,468 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:Arial, Helvetica, sans-serif;
+  overflow-x:hidden;
+  background:#f8f9fb;
+}
+
+.container{
+  width:90%;
+  max-width:1200px;
+  margin:auto;
+}
+
+/* =========================
+   BANNER
+========================= */
+
+.admission-banner{
+  position:relative;
+  width:100%;
+  height:420px;
+  overflow:hidden;
+
+  margin-top:120px;
+}
+
+.admission-banner img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+.banner-overlay{
+  position:absolute;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background:rgba(6,20,35,0.62);
+}
+
+.banner-content{
+  position:absolute;
+  top:50%;
+  left:50%;
+  transform:translate(-50%,-50%);
+  text-align:center;
+  z-index:5;
+}
+
+.banner-content h1{
+  font-size:46px;
+  color:#fff;
+  font-weight:800;
+  margin-bottom:20px;
+}
+
+/* BREADCRUMB */
+
+.breadcrumb{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:12px;
+}
+
+.breadcrumb a{
+  color:#fff;
+  font-size:18px;
+  font-weight:600;
+  text-decoration:none;
+}
+
+.breadcrumb span{
+  color:#fff;
+  font-size:18px;
+}
+
+.breadcrumb p{
+  color:#9ec86f;
+  font-size:18px;
+  font-weight:700;
+}
+
+/* =========================
+   ADMISSION SECTION
+========================= */
+
+.admission-section{
+  padding:110px 0;
+  background:#fff;
+}
+
+.admission-grid{
+  display:grid;
+  grid-template-columns:1fr 0.95fr;
+  gap:70px;
+  align-items:center;
+}
+
+/* LEFT */
+
+.sub-heading{
+  color:#ff2b6d;
+  font-size:22px;
+  font-weight:700;
+  display:inline-block;
+  margin-bottom:18px;
+}
+
+.admission-left h2{
+  font-size:36px;
+  line-height:1.2;
+  color:#1f3147;
+  font-weight:800;
+  margin-bottom:25px;
+}
+
+.green-line{
+  width:130px;
+  height:4px;
+  background:#9bc56d;
+  border-radius:10px;
+  margin-bottom:30px;
+}
+
+.admission-left p{
+  font-size:18px;
+  line-height:2;
+  color:#6d7c8c;
+  margin-bottom:45px;
+}
+
+/* FEATURES */
+
+.feature-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:22px;
+}
+
+.feature-box{
+  background:#fff;
+  padding:28px 20px;
+  border-radius:20px;
+  text-align:center;
+
+  box-shadow:0 8px 30px rgba(0,0,0,0.06);
+
+  transition:0.3s;
+}
+
+.feature-box:hover{
+  transform:translateY(-6px);
+}
+
+.feature-box i{
+  font-size:42px;
+  color:#ff2b6d;
+  margin-bottom:20px;
+}
+
+.feature-box h3{
+  font-size:20px;
+  color:#1f3147;
+  margin-bottom:14px;
+}
+
+.feature-box p{
+  font-size:15px;
+  line-height:1.7;
+  margin:0;
+}
+
+/* =========================
+   FORM
+========================= */
+
+.admission-form-box{
+  position:relative;
+  background:#9bc56d;
+  padding:55px 50px;
+  border-radius:10px;
+  overflow:hidden;
+
+  box-shadow:0 10px 35px rgba(0,0,0,0.08);
+}
+
+.form-bg-icon{
+  position:absolute;
+  right:-10px;
+  bottom:-30px;
+  font-size:260px;
+  color:rgba(255,255,255,0.07);
+}
+
+.admission-form-box h3{
+  font-size:36px;
+  color:#fff;
+  margin-bottom:35px;
+  font-weight:800;
+  position:relative;
+  z-index:2;
+}
+/* =========================
+   FORM
+========================= */
+
+.input-box{
+  margin-bottom:28px;
+
+  position:relative;
+  z-index:2;
+
+  display:flex;
+  flex-direction:column;
+}
+
+/* LABEL */
+
+.input-box label{
+  color:#696363;
+
+  font-size:16px;
+
+  font-weight:600;
+
+  margin-bottom:14px;
+}
+
+/* INPUT */
+
+.input-box input,
+.input-box textarea{
+  width:100%;
+
+  border:none;
+
+  border-bottom:
+  1px solid rgba(255,255,255,0.40);
+
+  background:transparent;
+
+  padding:0 0 16px;
+
+  font-size:17px;
+
+  color:#fff;
+
+  outline:none;
+
+  transition:0.3s;
+}
+
+/* FOCUS EFFECT */
+
+.input-box input:focus,
+.input-box textarea:focus{
+  border-bottom:
+  1px solid #ffffff;
+}
+
+/* TEXTAREA */
+
+.input-box textarea{
+  height:120px;
+
+  resize:none;
+}
+
+/* BUTTON */
+
+.admission-form-box button{
+  width:100%;
+
+  height:58px;
+
+  border:none;
+
+  background:#ff2b6d;
+
+  color:#fff;
+
+  font-size:18px;
+
+  font-weight:700;
+
+  border-radius:50px;
+
+  cursor:pointer;
+
+  transition:0.3s;
+
+  margin-top:10px;
+  position:relative;
+  z-index:2;
+}
+.admission-form-box button:hover{
+  background:#071b2d;
+}
+/*  TABLET */
+
+@media(min-width:768px) and (max-width:1024px){
+
+  .admission-banner{
+    height:320px;
+    margin-top:105px;
+  }
+
+  .banner-content h1{
+    font-size:48px;
+  }
+
+  .breadcrumb a,
+  .breadcrumb span,
+  .breadcrumb p{
+    font-size:16px;
+  }
+
+  .admission-section{
+    padding:80px 0;
+  }
+
+  .admission-grid{
+    grid-template-columns:1fr;
+    gap:50px;
+  }
+
+  .admission-left h2{
+    font-size:42px;
+  }
+
+  .admission-left p{
+    font-size:16px;
+  }
+
+  .feature-grid{
+    grid-template-columns:repeat(3,1fr);
+    gap:18px;
+  }
+
+  .feature-box{
+    padding:22px 16px;
+  }
+
+  .feature-box h3{
+    font-size:18px;
+  }
+
+  .admission-form-box{
+    padding:45px 35px;
+  }
+
+  .admission-form-box h3{
+    font-size:36px;
+  }
+
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:767px){
+
+  .admission-banner{
+    height:250px;
+    margin-top:90px;
+  }
+
+  .banner-content{
+    width:100%;
+    padding:0 15px;
+  }
+
+  .banner-content h1{
+    font-size:34px;
+    margin-bottom:14px;
+  }
+
+  .breadcrumb{
+    gap:8px;
+    flex-wrap:wrap;
+  }
+
+  .breadcrumb a,
+  .breadcrumb span,
+  .breadcrumb p{
+    font-size:14px;
+  }
+
+  .admission-section{
+    padding:70px 0;
+  }
+
+  .admission-grid{
+    grid-template-columns:1fr;
+    gap:40px;
+  }
+
+  .sub-heading{
+    font-size:18px;
+  }
+
+  .admission-left h2{
+    font-size:32px;
+    line-height:1.4;
+  }
+
+  .green-line{
+    width:90px;
+  }
+
+  .admission-left p{
+    font-size:15px;
+    line-height:1.9;
+    margin-bottom:30px;
+  }
+
+  .feature-grid{
+    grid-template-columns:1fr;
+    gap:20px;
+  }
+
+  .feature-box{
+    padding:24px 18px;
+  }
+
+  .feature-box i{
+    font-size:34px;
+  }
+
+  .feature-box h3{
+    font-size:18px;
+  }
+
+  .admission-form-box{
+    padding:40px 25px;
+  }
+
+  .admission-form-box h3{
+    font-size:30px;
+    margin-bottom:28px;
+  }
+
+  .input-box input,
+  .input-box textarea{
+    font-size:15px;
+  }
+
+  .admission-form-box button{
+    height:54px;
+    font-size:16px;
+  }
+
+  .form-bg-icon{
+    font-size:180px;
+  }
+}
